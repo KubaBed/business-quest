@@ -84,9 +84,6 @@ export default function Footer() {
             <Link href="/polityka-prywatnosci" className="hover:text-magenta-deep transition-colors">
               Polityka prywatności
             </Link>
-            <Link href="/regulamin" className="hover:text-magenta-deep transition-colors">
-              Regulamin
-            </Link>
           </div>
         </div>
       </div>

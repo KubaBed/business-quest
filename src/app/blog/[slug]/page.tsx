@@ -5,7 +5,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageHeader from "@/components/layout/PageHeader";
 import CtaBanner from "@/components/sections/CtaBanner";
+import RelatedServices from "@/components/sections/RelatedServices";
 import { posts, getPost, sortedPosts } from "@/data/posts";
+import { servicesForPost } from "@/data/relatedServices";
 
 interface Params {
   params: Promise<{ slug: string }>;
@@ -115,6 +117,8 @@ export default async function BlogPostPage({ params }: Params) {
               );
             })}
           </div>
+
+          <RelatedServices services={servicesForPost(post.slug)} />
 
           {/* Powrót */}
           <div className="mt-12 pt-8 border-t border-brand-border">

@@ -5,7 +5,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageHeader from "@/components/layout/PageHeader";
 import CtaBanner from "@/components/sections/CtaBanner";
+import RelatedServices from "@/components/sections/RelatedServices";
 import { caseStudies, getCaseStudy } from "@/data/caseStudies";
+import { servicesForCaseStudy } from "@/data/relatedServices";
 
 interface Params {
   params: Promise<{ slug: string }>;
@@ -179,6 +181,8 @@ export default async function CaseStudyDetailPage({ params }: Params) {
                   </figcaption>
                 </figure>
               )}
+
+              <RelatedServices services={servicesForCaseStudy(study.slug)} />
 
               {/* Powrót */}
               <div className="mt-12 pt-8 border-t border-brand-border">
