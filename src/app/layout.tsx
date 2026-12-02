@@ -16,13 +16,13 @@ const navServices = services.map(({ id, slug, name, tagline }) => ({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://businessquest.pl"),
-  title: "businessQuest — HR Consulting & Leadership Development",
+  title: "Twój pierwszy zespół HR w małej firmie | businessQuest",
   description:
-    "Wspieramy firmy technologiczne, e-commerce i kancelarie w budowaniu skutecznych zespołów i liderów. Relacje. Wyniki. Wzrost.",
+    "Sprawy zespołu przestają lądować tylko na Twoim biurku. Prowadzimy rekrutacje i procesy HR w mikro i małych firmach, a trudne decyzje przegadasz z nami.",
   openGraph: {
-    title: "businessQuest — HR Consulting & Leadership Development",
+    title: "Twój pierwszy zespół HR w małej firmie | businessQuest",
     description:
-      "Warsztaty liderskie, konsulting HR, webinary i programy rozwojowe dla nowoczesnych organizacji.",
+      "Sprawy zespołu przestają lądować tylko na Twoim biurku. Prowadzimy rekrutacje i procesy HR w mikro i małych firmach, a trudne decyzje przegadasz z nami.",
     locale: "pl_PL",
     type: "website",
     url: "https://businessquest.pl",
