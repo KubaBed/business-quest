@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { visibleMaterials } from "@/data/materials";
 
 const footerLinks = {
   uslugi: [
@@ -11,6 +12,7 @@ const footerLinks = {
     { label: "O nas", href: "/o-nas" },
     { label: "Case study", href: "/case-study" },
     { label: "Blog", href: "/blog" },
+    ...(visibleMaterials.length > 0 ? [{ label: "Materiały", href: "/materialy" }] : []),
     { label: "Kontakt", href: "/kontakt" },
   ],
 };

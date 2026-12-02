@@ -38,7 +38,13 @@ const sections: { title: string; body: React.ReactNode }[] = [
           firmy i odpowiedzi na pytania w formularzu.
         </li>
         <li>
-          Adres e-mail, jeśli zapiszesz się na nasz newsletter lub na webinar.
+          Adres e-mail (a z formularza materiału także imię), jeśli zapiszesz się
+          na nasz newsletter lub na webinar.
+        </li>
+        <li>
+          Imię i adres e-mail, jeśli poprosisz o materiał do pobrania, a przy
+          zapisie na listę zainteresowanych także wielkość firmy i wybrana wersja
+          materiału.
         </li>
         <li>
           Podstawowe dane techniczne (adres IP, typ przeglądarki, czas wizyty),
@@ -67,6 +73,15 @@ const sections: { title: string; body: React.ReactNode }[] = [
           RODO (Twoja zgoda, którą możesz wycofać w każdej chwili).
         </li>
         <li>
+          Wysłanie materiału, o który prosisz, albo wiadomości, że jest gotowy:
+          art. 6 ust. 1 lit. b RODO.
+        </li>
+        <li>
+          Przygotowanie materiału na podstawie wielkości firmy i wybranej wersji:
+          art. 6 ust. 1 lit. f RODO (nasz prawnie uzasadniony interes, czyli
+          poznanie potrzeb zainteresowanych).
+        </li>
+        <li>
           Obowiązki księgowe i podatkowe: art. 6 ust. 1 lit. c RODO.
         </li>
         <li>
@@ -90,6 +105,11 @@ const sections: { title: string; body: React.ReactNode }[] = [
           podatkowymi.
         </li>
         <li>Dane do newslettera: do wycofania zgody.</li>
+        <li>
+          Dane z próśb o materiały i z list zainteresowanych: do 12 miesięcy od
+          zapisu, a jeśli zapiszesz się też na newsletter, adres i imię do
+          wycofania zgody.
+        </li>
         <li>Logi serwera: do 30 dni.</li>
       </ul>
     ),
@@ -107,7 +127,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
           <li>Vercel (hosting strony),</li>
           <li>Web3Forms (przekazywanie wiadomości z formularza kontaktowego na naszą skrzynkę),</li>
           <li>Meta Platforms (formularze w reklamach na Facebooku i Instagramie),</li>
-          <li>MailerLite (wysyłka newslettera),</li>
+          <li>MailerLite (wysyłka newslettera i materiałów),</li>
           <li>biuro rachunkowe, jeśli dochodzi do współpracy.</li>
         </ul>
         <p>
@@ -143,7 +163,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
         </p>
         <p>
           Podanie danych jest dobrowolne, ale bez nich nie odpowiemy na
-          zapytanie. Nie podejmujemy wobec Ciebie decyzji w sposób
+          zapytanie ani nie wyślemy materiału. Nie podejmujemy wobec Ciebie decyzji w sposób
           zautomatyzowany ani nie profilujemy Cię.
         </p>
       </>
@@ -166,7 +186,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
       <p>
         Politykę aktualizujemy, gdy zmieniają się przepisy lub sposób, w jaki
         przetwarzamy dane. Aktualna wersja jest zawsze dostępna na tej stronie.
-        Ostatnia aktualizacja: 24 września 2026 r.
+        Ostatnia aktualizacja: 2 grudnia 2026 r.
       </p>
     ),
   },
